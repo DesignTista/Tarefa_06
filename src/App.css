@@ -1,0 +1,30 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  background-color: #05F258;
+  border-radius: 10%;
+}
+
+h1{
+  color: #262626;
+}
+
+input{
+  background-color:#262626;
+  font-weight: bold;
+  color:#05F258;
+  border-radius: 5%;
+  
+}
+
+p{
+  color: #262626;
+  font-weight: bolder;
+}
+
+span{
+  color: #ffffff;
+  font-weight: bolder;
+}
